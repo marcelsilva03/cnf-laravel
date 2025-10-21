@@ -43,12 +43,10 @@ No Windows, pode ser utilizado o Laragon para instalar PHP, MySQL e Apache de fo
    - Acesse o MySQL e crie um banco com o nome `cnf_local`
    - Ajuste no `.env` os campos `DB_DATABASE`, `DB_USERNAME` e `DB_PASSWORD` conforme o seu ambiente local
 
-6. Criar as tabelas (se já existirem migrations):
+6. Criar as tabelas:
    ```bash
    php artisan migrate
    ```
-
-   Caso ainda não existam migrations, aguarde a disponibilização dos arquivos de estrutura do banco.
 
 7. (Opcional) Popular o banco com dados de teste, caso existam seeders:
    ```bash
